@@ -45,10 +45,11 @@ I believe in creating reliable, maintainable systems that scale effectively. My 
 
 ## Stats
 
-![GitHub overview](https://hubney.com/api/github/cardasac/overview.svg)
-![Streak](https://hubney.com/api/github/cardasac/streak.svg)
-![Top languages](https://hubney.com/api/github/cardasac/languages.svg)
-![Activity](https://hubney.com/api/github/cardasac/activity.svg)
+<img src="https://hubney.com/api/github/cardasac/overview.svg" alt="GitHub overview" width="100%">
+<img src="https://hubney.com/api/github/cardasac/streak.svg" alt="Contribution streak" width="100%">
+<img src="https://hubney.com/api/github/cardasac/languages.svg" alt="Top languages" width="100%">
+<img src="https://hubney.com/api/github/cardasac/activity.svg" alt="Activity, last 52 weeks" width="100%">
+ 
  
 
 ## Let's Connect

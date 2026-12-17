@@ -43,6 +43,14 @@ I believe in creating reliable, maintainable systems that scale effectively. My 
 - **Security Best Practices**: Implementing secure-by-design principles
 - **Knowledge Sharing**: Mentoring and contributing to technical communities
 
+## Stats
+
+![GitHub overview](https://hubney.com/api/github/cardasac/overview.svg)
+![Streak](https://hubney.com/api/github/cardasac/streak.svg)
+![Top languages](https://hubney.com/api/github/cardasac/languages.svg)
+![Activity](https://hubney.com/api/github/cardasac/activity.svg)
+ 
+
 ## Let's Connect
 
 I'm always interested in discussing computer science topics, DevOps practices, and collaborative opportunities. Whether you're working on infrastructure challenges, full-stack development, or exploring new technologies, I'd love to connect and share insights.
